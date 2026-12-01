@@ -11,6 +11,7 @@ payload:
   - DOMAIN-KEYWORD,aircanada
   - DOMAIN-KEYWORD,jetblue
   - DOMAIN-KEYWORD,airnz
+  - DOMAIN-KEYWORD,p-airnz
   - DOMAIN-KEYWORD,westjet
   - DOMAIN-KEYWORD,flyporter
   - DOMAIN-KEYWORD,flyflair
